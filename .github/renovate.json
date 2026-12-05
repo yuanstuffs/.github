@@ -25,6 +25,7 @@
 	"npm": {
 		"postUpdateOptions": ["yarnDedupeHighest"],
 		"rangeStrategy": "bump",
+		"minimumReleaseAge": "1 day",
 		"packageRules": [
 			{
 				"matchUpdateTypes": ["patch"],
